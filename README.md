@@ -40,7 +40,7 @@ Below the wide breakpoint, every design uses a touch-safe bottom navigation suit
 
 - **Product-quality UI** - five complete design modes, mobile-first navigation, tablet split views, polished motion, dark mode, and readable empty states.
 - **Real persistence** - habits, categories, journal entries, profile details, design/theme preferences, calendar preference, and Daily Reminder settings live in SQLite through an Express REST API.
-- **Domain-oriented code** - tracking rules are isolated in `src/domain/`, with project vocabulary documented in `CONTEXT.md`.
+- **Domain-oriented code** - tracking rules are isolated in `src/domain/`, with project vocabulary documented in `GLOSSARY.md`.
 - **Regression coverage** - domain tests cover habit and journal rules; Playwright tests cover persisted flows, all design dashboards across responsive viewports, profile/avatar settings, and dark-mode contrast.
 - **Reproducible public assets** - README screenshots are generated from a temp database, so docs assets do not depend on local personal data.
 
@@ -133,7 +133,7 @@ The app opens at `http://localhost:3300`. The API listens at `http://127.0.0.1:3
 
 ```text
 habit-tracker/
-├── CONTEXT.md                 # Domain vocabulary for habits, completions, streaks, and journals
+├── GLOSSARY.md                 # Domain vocabulary for habits, completions, streaks, and journals
 ├── design-specifications.md   # Current UI component and screen specifications
 ├── docs/
 │   ├── images/                # README screenshots generated from seeded example data
@@ -230,7 +230,7 @@ Browser tests run with `npm run test:e2e`. Playwright starts `npm run dev:e2e`, 
 
 ## Documentation
 
-- `CONTEXT.md` - domain vocabulary for the app.
+- `GLOSSARY.md` - domain vocabulary for the app.
 - `design-specifications.md` - current component, screen, theme, motion, responsive, and accessibility specifications.
 - `docs/implementation-summary.md` - implementation overview with file-level pointers.
 - `docs/prompt.md` - original product/design brief.
